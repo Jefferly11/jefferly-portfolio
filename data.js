@@ -45,9 +45,9 @@ window.PORTFOLIO_DATA = {
       index: "01",
       title: "Full-Stack & 3D Web",
       focus:
-        "Membangun 13 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
+        "Membangun 14 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti Meja Nusantara, Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
       targetSection: "#karya",
-      actionLabel: "Lihat 13 karya aktif"
+      actionLabel: "Lihat 14 karya aktif"
     },
     {
       id: "ml",
@@ -214,6 +214,25 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "meja-nusantara",
+      title: "Meja Nusantara",
+      type: "Web App",
+      year: "2026",
+      domain: "meja-nusantara.vercel.app",
+      accent: "#42251D",
+      summary:
+        "Panduan kurasi kuliner editorial Indonesia bernuansa Café Troebel dengan 3-world palette (Espresso, Cream, Butter), 3D scroll paper-unfold, floating drift gallery, morphing cursor, dan ambient soundscape Web Audio API.",
+      details:
+        "Meja Nusantara merangkum 12 tempat makan pilihan lintas 6 kota di Indonesia (Jakarta, Bandung, Yogyakarta, Bali, Surabaya, Makassar) dengan tipografi monumental Instrument Serif, ritme warna espresso-cream-butter, efek foto arsip 3D terlipat saat di-scroll, kutipan word-highlight scrub, daftar restoran dengan cursor-following image preview, Live Search, tombol acak Pilihkan Meja Untukku, Floating Editorial Dock, toggle bahasa ID/EN, mode siang/malam, dan Daftar Kunjungan lokal.",
+      tags: ["Next.js 16", "GSAP & Lenis", "Framer Motion", "Web Audio API"],
+      image: "assets/images/projects/meja-nusantara.jpg?v=1",
+      imageAlt: "Thumbnail editorial website kurasi kuliner Meja Nusantara dengan kuali rendang dan rempah Indonesia",
+      liveUrl: "https://meja-nusantara.vercel.app",
+      liveLabel: "Buka Meja Nusantara",
+      repoUrl: "https://github.com/Jefferly11/meja-nusantara",
+      repoLabel: "GitHub"
+    },
     {
       id: "firma-presisi",
       title: "Firma Presisi",
