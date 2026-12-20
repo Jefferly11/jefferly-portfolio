@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jefferly Mathew Miharja | Portofolio Teknik Informatika UK Maranatha</title>
+  <meta
+    name="description"
+    content="Portofolio Jefferly Mathew Miharja, mahasiswa Teknik Informatika Universitas Kristen Maranatha: 9 karya web/3D/EdTech/game, 18 sertifikat, pendidikan, dan pengalaman organisasi."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="presisi-motion.css?v=1">
+  <script src="data.js?v=14" defer></script>
+  <script src="script.js?v=14" defer></script>
+  <script src="presisi-motion.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header" id="beranda">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="wordmark" href="#beranda" aria-label="Beranda Jefferly Mathew Miharja">
+        Jefferly Mathew Miharja
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#karya">Karya</a>
+        <a href="#sertifikat">Sertifikat</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#organisasi">Organisasi</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="open-command-btn"
+          aria-haspopup="dialog"
+          aria-controls="command-dialog"
+          aria-label="Buka navigasi cepat dengan Ctrl+K"
+        >
+          <span class="cmd-trigger-label">Navigasi Cepat</span>
+          <kbd class="kbd-chip">Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="motion-toggle-btn"
+          aria-label="Jeda animasi gerak latar"
+          aria-pressed="false"
+          title="Jeda / Putar animasi latar"
+        >
+          <svg class="icon-svg" id="motion-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="6.5" y="5" width="3.8" height="14" rx="1"></rect>
+            <rect x="13.7" y="5" width="3.8" height="14" rx="1"></rect>
+          </svg>
+          <svg class="icon-svg hidden" id="motion-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M8 5.5l10 6.5-10 6.5V5.5z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="Ubah tema warna ke mode gelap"
+          aria-pressed="false"
+        >
+          <svg class="icon-svg" id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path>
+          </svg>
+          <svg class="icon-svg hidden" id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M20.2 14.8A8.5 8.5 0 1 1 9.2 3.8a6.8 6.8 0 0 0 11 11Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Buka menu navigasi"
+        >
+          <span>Menu</span>
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer-panel" aria-label="Menu navigasi ponsel">
+      <div class="mobile-drawer-top">
+        <span class="wordmark">Jefferly Mathew Miharja</span>
+        <button type="button" class="icon-btn" id="close-drawer-btn" aria-label="Tutup menu navigasi">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#tentang" data-close-drawer>Tentang &amp; Keahlian</a></li>
+        <li><a href="#karya" data-close-drawer>Karya Pilihan (13)</a></li>
+        <li><a href="#sertifikat" data-close-drawer>Sertifikat (18)</a></li>
+        <li><a href="#pendidikan" data-close-drawer>Riwayat Pendidikan</a></li>
+        <li><a href="#organisasi" data-close-drawer>Pengalaman Organisasi</a></li>
+        <li><a href="#kontak" data-close-drawer>Kontak &amp; Tautan</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a class="pill-btn pill-btn-dark full-width" href="https://wa.me/6285117565241" target="_blank" rel="noopener noreferrer">
+          Chat WhatsApp
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <nav class="scroll-rail" id="scroll-rail" aria-label="Navigasi progres scroll">
+      <span class="scroll-rail-counter" id="scroll-rail-counter" aria-hidden="true">01/07</span>
+      <div class="scroll-rail-track" aria-hidden="true">
+        <div class="scroll-rail-fill" id="scroll-rail-fill"></div>
+      </div>
+      <a href="#beranda" class="scroll-rail-dot is-active" data-rail-target="beranda" aria-label="Ke Beranda"><span>Beranda</span></a>
+      <a href="#tentang" class="scroll-rail-dot" data-rail-target="tentang" aria-label="Ke Tentang"><span>Tentang</span></a>
+      <a href="#karya" class="scroll-rail-dot" data-rail-target="karya" aria-label="Ke Karya"><span>Karya</span></a>
+      <a href="#sertifikat" class="scroll-rail-dot" data-rail-target="sertifikat" aria-label="Ke Sertifikat"><span>Sertifikat</span></a>
+      <a href="#pendidikan" class="scroll-rail-dot" data-rail-target="pendidikan" aria-label="Ke Pendidikan"><span>Pendidikan</span></a>
+      <a href="#organisasi" class="scroll-rail-dot" data-rail-target="organisasi" aria-label="Ke Organisasi"><span>Organisasi</span></a>
+      <a href="#kontak" class="scroll-rail-dot" data-rail-target="kontak" aria-label="Ke Kontak"><span>Kontak</span></a>
+    </nav>
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <canvas class="hero-motion-canvas" id="hero-motion-canvas" aria-hidden="true"></canvas>
+      <div class="hero-aura" aria-hidden="true"></div>
+      <div class="hero-floating-tools" id="hero-floating-tools" aria-label="Pintasan logo tools AI dan desain"></div>
+      <div class="container hero-container">
+        <div class="hero-heading-block">
+          <h1 id="hero-heading" class="hero-title">
+            <span class="hero-title-sans">Halo, saya Jefferly Mathew Miharja</span>
+            <span class="hero-title-serif">Teknik Informatika</span>
+          </h1>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-side hero-side-left">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-status-text">Mahasiswa Teknik Informatika · UK Maranatha</span>
+            </div>
+
+            <div class="hero-location">
+              <span class="meta-label">Kampus &amp; Domisili</span>
+              <p class="meta-value" id="hero-location-text">Bandung, Indonesia</p>
+            </div>
+          </div>
+
+          <figure class="hero-portrait-card" data-tilt>
+            <img
+              src="assets/images/gambar1.jpg"
+              alt="Foto Jefferly Mathew Miharja mengenakan hoodie hitam dan kacamata"
+              width="640"
+              height="853"
+              fetchpriority="high"
+              decoding="async"
+              class="hero-portrait-img"
+            >
+            <figcaption class="sr-only">Jefferly Mathew Miharja, mahasiswa Teknik Informatika Universitas Kristen Maranatha</figcaption>
+          </figure>
+
+          <div class="hero-side hero-side-right">
+            <p class="hero-intro" id="hero-tagline"></p>
+            <div class="hero-cta-row">
+              <a class="pill-btn pill-btn-dark" href="#kontak">Hubungi Saya</a>
+              <a class="pill-btn pill-btn-outline" href="#karya">Lihat 13 Karya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="it-hook-bar" aria-label="Pemilih peran interaktif">
+          <div class="it-hook-tabs" role="tablist" aria-label="Peran dan fokus Jefferly" id="role-tablist"></div>
+          <div class="it-hook-output" id="role-panel" role="tabpanel" aria-live="polite">
+            <p class="it-hook-focus" id="role-focus-text"></p>
+            <a class="it-hook-link" id="role-action-link" href="#karya">Lihat 13 karya aktif</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack-strip" aria-label="Bidang dan keahlian">
+      <div class="marquee-viewport">
+        <ul class="stack-marquee" id="stack-marquee">
+          <li>React &amp; Next.js</li>
+          <li aria-hidden="true">/</li>
+          <li>TypeScript</li>
+          <li aria-hidden="true">/</li>
+          <li>Three.js &amp; R3F</li>
+          <li aria-hidden="true">/</li>
+          <li>Claude &amp; Gemini</li>
+          <li aria-hidden="true">/</li>
+          <li>Antigravity &amp; Cursor</li>
+          <li aria-hidden="true">/</li>
+          <li>ChatGPT</li>
+          <li aria-hidden="true">/</li>
+          <li>Figma &amp; Canva</li>
+          <li aria-hidden="true">/</li>
+          <li>Public Speaking (4x Certified)</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">React &amp; Next.js</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">TypeScript</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">Three.js &amp; R3F</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">Claude &amp; Gemini</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">Antigravity &amp; Cursor</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">ChatGPT</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">Figma &amp; Canva</li>
+          <li aria-hidden="true">/</li>
+          <li aria-hidden="true">Public Speaking (4x Certified)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section about-section" id="tentang" aria-labelledby="about-heading">
+      <div class="container about-container reveal-item">
+        <p class="section-eyebrow">/ Tentang &amp; Keahlian Tersertifikasi</p>
+        <h2 id="about-heading" class="sr-only">Tentang Jefferly Mathew Miharja</h2>
+        <p class="about-statement">
+          <span class="statement-strong" id="about-primary"></span>
+          <span class="statement-muted" id="about-secondary"></span>
+        </p>
+
+        <div class="skills-interactive">
+          <div class="skill-chips-grid" id="skill-chips" role="group" aria-label="Pilih keahlian untuk melihat detail"></div>
+          <div class="skill-inspector" id="skill-inspector" aria-live="polite">
+            <div class="skill-inspector-head">
+              <div>
+                <span class="skill-inspector-cat" id="skill-detail-cat">Teknis</span>
+                <h3 class="skill-inspector-title" id="skill-detail-name">Web Development</h3>
+              </div>
+              <span class="skill-inspector-percent" id="skill-detail-level">85%</span>
+            </div>
+            <div class="skill-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85" id="skill-detail-bar-wrap" aria-label="Tingkat penguasaan keahlian">
+              <div class="skill-meter-fill" id="skill-detail-bar" style="width: 85%"></div>
+            </div>
+            <p class="skill-inspector-note" id="skill-detail-note"></p>
+          </div>
+        </div>
+
+        <div class="tools-block" aria-labelledby="tools-heading">
+          <div class="tools-block-head">
+            <div>
+              <p class="section-eyebrow">/ Alur Kerja Harian</p>
+              <h3 id="tools-heading" class="tools-heading">Tools AI &amp; Desain yang Dikuasai</h3>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filter tools AI dan desain" id="tool-filters">
+              <button type="button" class="filter-btn is-active" data-tool-filter="all" aria-pressed="true">Semua (7)</button>
+              <button type="button" class="filter-btn" data-tool-filter="AI & Coding" aria-pressed="false">AI &amp; Coding (5)</button>
+              <button type="button" class="filter-btn" data-tool-filter="Desain" aria-pressed="false">Desain (2)</button>
+            </div>
+          </div>
+          <div class="tools-grid" id="tools-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="alur" aria-labelledby="process-heading">
+      <div class="scroll-orb scroll-orb-left" data-scroll-parallax="-0.12" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-center reveal-item">
+          <p class="section-eyebrow">/ Cara Saya Bekerja</p>
+          <h2 id="process-heading" class="section-title">Design. Develop. Deliver.</h2>
+        </div>
+
+        <div class="process-stage">
+          <svg class="process-connector-svg" id="process-connector-svg" viewBox="0 0 1100 120" fill="none" aria-hidden="true">
+            <path class="connector-path-bg" d="M180 78 C 310 18, 400 18, 530 46" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" opacity="0.28" />
+            <path class="connector-path-draw" data-scroll-draw d="M180 78 C 310 18, 400 18, 530 46" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="180" cy="78" r="5" fill="var(--bg-page)" stroke="currentColor" stroke-width="2" />
+            <circle cx="530" cy="46" r="5" fill="var(--bg-page)" stroke="currentColor" stroke-width="2" />
+            <path class="connector-path-bg" d="M570 46 C 700 18, 790 18, 920 78" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" opacity="0.28" />
+            <path class="connector-path-draw" data-scroll-draw d="M570 46 C 700 18, 790 18, 920 78" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="570" cy="46" r="5" fill="var(--bg-page)" stroke="currentColor" stroke-width="2" />
+            <circle cx="920" cy="78" r="5" fill="var(--bg-page)" stroke="currentColor" stroke-width="2" />
+          </svg>
+          <div class="process-grid" id="process-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section" id="karya" aria-labelledby="works-heading">
+      <div class="scroll-orb scroll-orb-right" data-scroll-parallax="0.14" aria-hidden="true"></div>
+      <div class="container">
+        <div class="works-top-bar reveal-item">
+          <div>
+            <p class="section-eyebrow">/ Karya Pilihan</p>
+            <h2 id="works-heading" class="section-title">11 Proyek Web, AI, 3D, EdTech &amp; Game</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter kategori proyek" id="project-filters">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua (11)</button>
+            <button type="button" class="filter-btn" data-filter="Web App" aria-pressed="false">Web App (4)</button>
+            <button type="button" class="filter-btn" data-filter="EdTech" aria-pressed="false">EdTech (3)</button>
+            <button type="button" class="filter-btn" data-filter="3D & Website" aria-pressed="false">3D &amp; Website (3)</button>
+            <button type="button" class="filter-btn" data-filter="Game" aria-pressed="false">Game (1)</button>
+          </div>
+        </div>
+
+        <div class="works-grid" id="projects-container"></div>
+      </div>
+    </section>
+
+    <section class="section certs-section" id="sertifikat" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="works-top-bar reveal-item">
+          <div>
+            <p class="section-eyebrow">/ Pencapaian &amp; Pelatihan</p>
+            <h2 id="certs-heading" class="section-title">18 Sertifikat <span class="title-muted">&amp; Penghargaan</span></h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter kategori sertifikat" id="cert-filters">
+            <button type="button" class="filter-btn is-active" data-cert-filter="all" aria-pressed="true">Semua (18)</button>
+            <button type="button" class="filter-btn" data-cert-filter="Kompetisi" aria-pressed="false">Kompetisi (4)</button>
+            <button type="button" class="filter-btn" data-cert-filter="Teknologi" aria-pressed="false">Teknologi (4)</button>
+            <button type="button" class="filter-btn" data-cert-filter="Public Speaking" aria-pressed="false">Public Speaking (4)</button>
+            <button type="button" class="filter-btn" data-cert-filter="Kampus" aria-pressed="false">Kampus (6)</button>
+          </div>
+        </div>
+
+        <div class="certs-grid" id="certs-container"></div>
+
+        <div class="certs-more-wrap" id="certs-more-wrap">
+          <button type="button" class="pill-btn pill-btn-outline" id="certs-toggle-all-btn">
+            Tampilkan Semua Sertifikat (18)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section edu-section" id="pendidikan" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-header-center reveal-item">
+          <p class="section-eyebrow">/ Riwayat Pendidikan</p>
+          <h2 id="edu-heading" class="section-title">Jejak Akademik <span class="title-muted">2019 - Sekarang</span></h2>
+        </div>
+
+        <div class="edu-progress-track" id="edu-progress-track" aria-hidden="true">
+          <div class="edu-progress-line">
+            <div class="edu-progress-fill" id="edu-progress-fill"></div>
+          </div>
+          <div class="edu-milestones">
+            <span class="edu-milestone is-lit" data-edu-step="0">2026 · UK Maranatha</span>
+            <span class="edu-milestone" data-edu-step="1">2022 - 2025 · SMA</span>
+            <span class="edu-milestone" data-edu-step="2">2019 - 2022 · SMP</span>
+          </div>
+        </div>
+
+        <div class="edu-timeline" id="edu-timeline"></div>
+      </div>
+    </section>
+
+    <section class="section org-section" id="organisasi" aria-labelledby="org-heading">
+      <div class="container">
+        <div class="org-title-wrap reveal-item">
+          <p class="section-eyebrow">/ Kepemimpinan &amp; Kolaborasi</p>
+          <h2 id="org-heading" class="section-title">
+            Pengalaman Organisasi <span class="title-muted">&amp; TIK</span>
+          </h2>
+        </div>
+
+        <div class="org-split">
+          <div class="org-profile-col reveal-item">
+            <div class="org-portrait-frame" data-tilt>
+              <img
+                src="assets/images/gambar1.jpg"
+                alt="Jefferly Mathew Miharja"
+                width="480"
+                height="640"
+                loading="lazy"
+                class="org-portrait-img"
+              >
+            </div>
+            <div class="org-signature-row">
+              <div class="social-icon-row" id="org-socials"></div>
+              <div class="org-signature">
+                <span class="signature-name">Jefferly Mathew Miharja</span>
+                <span class="signature-role">UK Maranatha · Informatika</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="org-timeline-col reveal-item">
+            <p class="org-lead">
+              Aktif di Sekbid TIK OSIS dan menjabat sebagai Koordinator Sekbid TIK Pramuka di SMA Kristen Terang Bangsa melatih saya mengelola kebutuhan teknologi acara, memimpin koordinasi tim, dan menjaga komunikasi tetap solid.
+            </p>
+            <div class="org-accordion" id="org-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="kontak" aria-labelledby="contact-heading">
+      <div class="container contact-container">
+        <div class="contact-cta-box reveal-item">
+          <p class="section-eyebrow">/ Kontak</p>
+          <h2 id="contact-heading" class="contact-title">Mari Berkolaborasi</h2>
+          <p class="contact-sub">
+            Tertarik berdiskusi soal proyek web app, storefront 3D, EdTech, Machine Learning, atau kolaborasi kampus? Hubungi saya langsung melalui WhatsApp, email, atau formulir di samping.
+          </p>
+
+          <div class="contact-actions">
+            <a class="pill-btn pill-btn-dark" href="https://wa.me/6285117565241" target="_blank" rel="noopener noreferrer">
+              Chat WhatsApp
+            </a>
+            <a class="pill-btn pill-btn-outline" href="mailto:mathew.miharja@gmail.com">
+              Kirim Email
+            </a>
+            <button type="button" class="pill-btn pill-btn-outline" id="copy-email-btn">
+              Salin Email
+            </button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <form class="contact-form reveal-item" id="contact-form" novalidate>
+          <h3 class="form-title">Tulis Pesan Cepat</h3>
+          <p class="form-hint">Pesan akan membuka aplikasi email kamu dengan teks yang sudah terisi rapi.</p>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="sender-name">Nama kamu</label>
+              <input id="sender-name" name="name" type="text" autocomplete="name" placeholder="Nama lengkap atau instansi" required>
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-topic">Topik</label>
+              <select id="sender-topic" name="topic">
+                <option value="Kolaborasi Proyek Web / 3D">Kolaborasi Proyek Web / 3D</option>
+                <option value="Diskusi EdTech / AI">Diskusi EdTech / AI</option>
+                <option value="Kegiatan Organisasi / Event">Kegiatan Organisasi / Event</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Pesan singkat</label>
+            <textarea id="sender-message" name="message" rows="3" placeholder="Ceritakan singkat proyek atau hal yang ingin dibahas..." required></textarea>
+            <span class="field-error" id="error-message" role="alert"></span>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="pill-btn pill-btn-dark">Siapkan di Email</button>
+            <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-nav-row">
+        <nav class="footer-links" aria-label="Navigasi bawah">
+          <a href="#beranda">Beranda</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#karya">Karya</a>
+          <a href="#sertifikat">Sertifikat</a>
+          <a href="#pendidikan">Pendidikan</a>
+          <a href="#organisasi">Organisasi</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <div class="footer-socials" id="footer-socials"></div>
+
+        <p class="footer-copy">&copy; 2026 Jefferly Mathew Miharja.</p>
+      </div>
+
+      <p class="footer-wordmark" id="footer-wordmark" aria-hidden="true">Jefferly Mathew Miharja</p>
+    </div>
+  </footer>
+
+  <dialog class="modal-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-meta" id="project-dialog-meta"></span>
+          <h3 id="project-dialog-title" class="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="close-project-dialog" aria-label="Tutup detail proyek">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <img id="project-dialog-img" class="modal-image" src="" alt="" width="800" height="450">
+      <p id="project-dialog-desc" class="modal-desc"></p>
+      <div id="project-dialog-tags" class="tag-row"></div>
+      <div class="modal-actions">
+        <a id="project-dialog-live" class="pill-btn pill-btn-dark" href="#" target="_blank" rel="noopener noreferrer">Buka Proyek</a>
+        <a id="project-dialog-repo" class="pill-btn pill-btn-outline" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog media-dialog" id="media-dialog" aria-labelledby="media-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-meta" id="media-dialog-meta"></span>
+          <h3 id="media-dialog-title" class="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="close-media-dialog" aria-label="Tutup pratinjau gambar">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <img id="media-dialog-img" class="modal-media-img" src="" alt="" width="900" height="600">
+      <div class="media-dialog-footer">
+        <div class="media-dialog-nav" id="media-dialog-nav">
+          <button type="button" class="pill-btn pill-btn-outline" id="media-prev-btn">Sebelumnya</button>
+          <span class="modal-meta" id="media-counter"></span>
+          <button type="button" class="pill-btn pill-btn-outline" id="media-next-btn">Berikutnya</button>
+        </div>
+        <a id="media-pdf-link" class="pill-btn pill-btn-dark hidden" href="#" target="_blank" rel="noopener noreferrer">Buka PDF Asli</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog command-dialog" id="command-dialog" aria-labelledby="command-dialog-title">
+    <div class="command-card">
+      <div class="command-head">
+        <label for="command-search" id="command-dialog-title" class="sr-only">Cari bagian atau tindakan cepat</label>
+        <input
+          id="command-search"
+          type="search"
+          class="command-input"
+          placeholder="Cari TakarKas, LinkGuard, sertifikat, pendidikan, WhatsApp..."
+          autocomplete="off"
+        >
+        <button type="button" class="icon-btn" id="close-command-dialog" aria-label="Tutup navigasi cepat">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <ul class="command-list" id="command-list" role="listbox" aria-label="Daftar tindakan cepat"></ul>
+      <div class="command-footer">
+        <span>Tekan Enter untuk membuka, Esc untuk menutup</span>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
