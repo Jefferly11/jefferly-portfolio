@@ -94,6 +94,8 @@
   const scrollProgressEl = document.getElementById("scroll-progress");
   const scrollRailFill = document.getElementById("scroll-rail-fill");
   const scrollRailCounter = document.getElementById("scroll-rail-counter");
+  const sectionLinks = document.querySelectorAll(".desktop-nav a, .mobile-nav-list a");
+  let currentSection;
   const railDots = Array.from(document.querySelectorAll("[data-rail-target]"));
   const heroAuraEl = document.querySelector(".hero-aura");
   const heroPortraitEl = document.querySelector(".hero-portrait-card");
@@ -156,6 +158,14 @@
     railDots.forEach((dot, idx) => {
       dot.classList.toggle("is-active", idx === activeIdx);
     });
+    const activeHash = railDots[activeIdx]?.hash;
+    if (activeHash !== currentSection) {
+      currentSection = activeHash;
+      sectionLinks.forEach(link => {
+        if (link.hash === activeHash) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }
     if (scrollRailCounter) {
       scrollRailCounter.textContent = "0" + (activeIdx + 1) + "/0" + railDots.length;
     }
@@ -819,6 +829,9 @@
     if (event.target === projectDialog) projectDialog.close();
   });
 
+  const projectSearch = document.getElementById("project-search");
+  const projectResultCount = document.getElementById("project-result-count");
+
   function renderProjects(filterValue) {
     activeFilter = filterValue;
     projectFilters.querySelectorAll("button").forEach((btn) => {
@@ -832,9 +845,19 @@
         ? data.projects
         : data.projects.filter((project) => project.type === filterValue);
 
+    const query = projectSearch.value.trim().toLocaleLowerCase("id");
+    const matches = filtered.filter((project) =>
+      [project.title, project.type, project.summary, ...(project.tags || [])]
+        .join(" ").toLocaleLowerCase("id").includes(query)
+    );
+    projectResultCount.textContent = matches.length + " karya ditampilkan";
     projectsContainer.replaceChildren();
+    if (!matches.length) {
+      const empty = el("p", "project-empty", "Karya tidak ditemukan. Coba kata kunci atau kategori lain.");
+      projectsContainer.appendChild(empty);
+    }
 
-    filtered.forEach((project) => {
+    matches.forEach((project) => {
       const card = el("article", "project-card");
       attachTilt(card);
 
@@ -890,6 +913,7 @@
   projectFilters.querySelectorAll("button").forEach((btn) => {
     btn.addEventListener("click", () => renderProjects(btn.dataset.filter));
   });
+  projectSearch.addEventListener("input", () => renderProjects(activeFilter));
   renderProjects(activeFilter);
 
   /* Certificates Section (18 Certificates + Category Filters + Show More) */

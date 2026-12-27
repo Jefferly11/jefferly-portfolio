@@ -9,7 +9,7 @@ window.PORTFOLIO_DATA = {
     whatsapp: "https://wa.me/6285117565241",
     status: "Mahasiswa Teknik Informatika · UK Maranatha",
     tagline:
-      "Design. Develop. Deliver. Mahasiswa Teknik Informatika Universitas Kristen Maranatha yang membangun aplikasi web interaktif, 3D storefront, AI & EdTech, serta aktif berorganisasi.",
+      "Saya membuat aplikasi web, toko 3D, dan alat belajar interaktif di Bandung. Dari kasir untuk UMKM sampai latihan bahasa Mandarin." ,
     aboutPrimary:
       "Mahasiswa S1 Teknik Informatika di Universitas Kristen Maranatha yang membangun produk web nyata, mulai dari PWA kasir UMKM, keamanan tautan, 3D web, hingga platform belajar bahasa,",
     aboutSecondary:
@@ -45,9 +45,9 @@ window.PORTFOLIO_DATA = {
       index: "01",
       title: "Full-Stack & 3D Web",
       focus:
-        "Membangun 14 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti Meja Nusantara, Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
+        "Membangun 15 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti SpecForge Studio, Meja Nusantara, Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
       targetSection: "#karya",
-      actionLabel: "Lihat 14 karya aktif"
+      actionLabel: "Lihat 15 karya aktif"
     },
     {
       id: "ml",
@@ -214,6 +214,25 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "specforge-studio",
+      title: "SpecForge Studio",
+      type: "Web App",
+      year: "2026",
+      domain: "specforge-studio.vercel.app",
+      accent: "#1D4ED8",
+      summary:
+        "Web Blueprint, Design System & Flowchart Architect yang mengubah 1 kalimat ide menjadi paket PRD.md, Live Design Playground teraudit WCAG 2.1, kanvas React Flow tersinkron Mermaid, 100 referensi website visual, dan export ZIP 9 berkas.",
+      details:
+        "SpecForge Studio menjalankan 4-Agent Anti-Generic Blueprint Pipeline (Demo Mode, Local AI Ollama/LM Studio, dan BYOK Gemini/OpenAI) dengan gaya Architectural Blueprint Editorial. Dilengkapi GSAP 3D Paper-Unfold Specimen Dossier, HTML5 Canvas Screenshot Color Extractor, Live Design System Playground dengan kalkulator kontras WCAG 2.1 AA + tombol Auto-Fix, kanvas flowchart interaktif React Flow + Dagre yang tersinkron dua arah ke Mermaid, AI Improviser dengan Before/After Diff, riwayat versi lokal IndexedDB, serta indeks 100 referensi website nyata lintas 10 kategori lengkap dengan visualisasi mini-website interaktif dan toggle Desktop/Mobile.",
+      tags: ["Next.js 15", "GSAP & Framer Motion", "React Flow", "Design System & WCAG"],
+      image: "assets/images/projects/specforge-studio.jpg?v=1",
+      imageAlt: "Thumbnail antarmuka SpecForge Studio bergaya Architectural Blueprint Editorial dengan 3D paper-unfold dossier dan Idea Composer",
+      liveUrl: "https://specforge-studio.vercel.app",
+      liveLabel: "Buka SpecForge Studio",
+      repoUrl: "https://github.com/Jefferly11/specforge-studio",
+      repoLabel: "GitHub"
+    },
     {
       id: "meja-nusantara",
       title: "Meja Nusantara",
