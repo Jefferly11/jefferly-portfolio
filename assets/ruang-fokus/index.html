@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176752">
+<meta name="description" content="Pilih tugas, jalankan timer fokus, dan pantau target harian di perangkat ini.">
+<title>Ruang Fokus</title>
+<link rel="icon" href="192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<script defer src="panels.js"></script>
+<script defer src="scene.js"></script>
+</head>
+<body>
+<header>
+<h1><i class="brand" aria-hidden="true"></i>Ruang Fokus</h1>
+<time></time>
+<button class="icon" id="sound" aria-label="Suara dan notifikasi" title="Suara dan notifikasi"><svg viewBox="0 0 24 24"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4"/></svg></button>
+<button class="icon" id="settings" aria-label="Pengaturan" title="Pengaturan"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 18h20M7 2v8m10 4v8"/></svg></button>
+</header>
+<main>
+<section id="hero" aria-label="Timer">
+<div class="timer">
+<div class="modes" role="group" aria-label="Mode timer">
+<button aria-pressed="true">Fokus</button><button aria-pressed="false">Jeda pendek</button><button aria-pressed="false">Jeda panjang</button>
+</div>
+<button id="clock" title="Atur durasi" aria-label="Atur durasi" aria-describedby="digits"><span role="timer" id="digits">25:00</span></button>
+<div id="current" aria-live="polite"></div>
+<div class="controls">
+<button id="play" class="primary">Mulai</button>
+<button id="reset" class="icon" title="Atur ulang" aria-label="Atur ulang"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9h2m-2-2 3 3-3 3"/></svg></button>
+<button id="full" title="Layar penuh" aria-label="Layar penuh"><svg viewBox="0 0 24 24"><path d="M2 9V2h7m6 0h7v7m0 6v7h-7m-6 0H2v-7"/></svg></button>
+<button id="back" hidden>Fokus</button>
+</div>
+<small id="hint"></small>
+</div>
+<div id="desk" aria-hidden="true">
+  <img src="desk.webp" alt="" width="1200" height="720">
+  <canvas hidden></canvas><i></i>
+  <svg class="steam" viewBox="0 0 600 360">
+    <path d="M224 219c15-24-14-30 2-56s-10-30 0-53"/>
+    <path d="M246 224c-10-24 14-30 2-53s10-31 0-52"/>
+  </svg>
+</div>
+</section>
+<section class="goal" aria-label="Target hari ini">
+<button id="goal" title="Ubah target harian">Target hari ini<strong id="daily"></strong></button>
+<div class="track" role="progressbar" aria-label="Progres harian" aria-valuemin="0"><i></i></div>
+<button class="link" id="stats">Statistik</button>
+</section>
+<div class="cards">
+<section class="card">
+<div class="between"><h2>Tugas hari ini</h2><small id="count"></small></div>
+<div class="fields">
+<input list="projects" id="project" placeholder="Proyek (opsional)" aria-label="Proyek untuk tugas baru" maxlength="40"><datalist id="projects"></datalist>
+<button id="template" aria-haspopup="dialog">Template <svg viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"/></svg></button>
+</div>
+<form id="add"><input id="task" autocomplete="off" placeholder="Tambah tugas baru…" maxlength="120" required aria-label="Tugas baru"><button class="primary" aria-label="Tambah tugas">+</button></form>
+<ul id="tasks"></ul>
+</section>
+<section class="card history">
+<h2>Riwayat sesi</h2>
+<div class="between"><span>Hari ini</span><strong id="total"></strong></div>
+<ul id="sessions"></ul>
+<button class="link" id="report">Lihat statistik 7 hari</button>
+</section>
+</div>
+</main>
+<div id="status" role="status"></div>
+<dialog aria-labelledby="heading"></dialog>
+<noscript>Aktifkan JavaScript untuk menjalankan timer.</noscript>
+</body>
+</html>

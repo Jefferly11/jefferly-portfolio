@@ -45,9 +45,9 @@ window.PORTFOLIO_DATA = {
       index: "01",
       title: "Full-Stack & 3D Web",
       focus:
-        "Membangun 15 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti SpecForge Studio, Meja Nusantara, Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
+        "Membangun 18 proyek aktif dengan React, Next.js, Astro, TypeScript, Three.js, Framer Motion, GSAP, PWA, dan Tailwind CSS seperti SIAGA TETANGGA, BeatCraft Studio, SpecForge Studio, Meja Nusantara, Firma Presisi, Kopi Kebun Halimun, Trailvane, BearDev Studio 3D, TakarKas, dan Caffeine 3D Coffee.",
       targetSection: "#karya",
-      actionLabel: "Lihat 15 karya aktif"
+      actionLabel: "Lihat 18 karya aktif"
     },
     {
       id: "ml",
@@ -215,24 +215,88 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     {
-      id: "specforge-studio",
-      title: "SpecForge Studio",
+      id: "siaga-tetangga",
+      title: "SIAGA TETANGGA",
       type: "Web App",
       year: "2026",
-      domain: "specforge-studio.vercel.app",
-      accent: "#1D4ED8",
+      domain: "siaga-tetangga.vercel.app",
+      accent: "#0F5132",
       summary:
-        "Web Blueprint, Design System & Flowchart Architect yang mengubah 1 kalimat ide menjadi paket PRD.md, Live Design Playground teraudit WCAG 2.1, kanvas React Flow tersinkron Mermaid, 100 referensi website visual, dan export ZIP 9 berkas.",
+        "Platform koordinasi darurat komunitas, peta posko & rute aman, transparansi bansos tersamar, layanan surat warga, tas siaga 72 jam, dan panel koordinator RW berbasis Next.js 16.",
       details:
-        "SpecForge Studio menjalankan 4-Agent Anti-Generic Blueprint Pipeline (Demo Mode, Local AI Ollama/LM Studio, dan BYOK Gemini/OpenAI) dengan gaya Architectural Blueprint Editorial. Dilengkapi GSAP 3D Paper-Unfold Specimen Dossier, HTML5 Canvas Screenshot Color Extractor, Live Design System Playground dengan kalkulator kontras WCAG 2.1 AA + tombol Auto-Fix, kanvas flowchart interaktif React Flow + Dagre yang tersinkron dua arah ke Mermaid, AI Improviser dengan Before/After Diff, riwayat versi lokal IndexedDB, serta indeks 100 referensi website nyata lintas 10 kategori lengkap dengan visualisasi mini-website interaktif dan toggle Desktop/Mobile.",
-      tags: ["Next.js 15", "GSAP & Framer Motion", "React Flow", "Design System & WCAG"],
-      image: "assets/images/projects/specforge-studio.jpg?v=1",
-      imageAlt: "Thumbnail antarmuka SpecForge Studio bergaya Architectural Blueprint Editorial dengan 3D paper-unfold dossier dan Idea Composer",
-      liveUrl: "https://specforge-studio.vercel.app",
-      liveLabel: "Buka SpecForge Studio",
-      repoUrl: "https://github.com/Jefferly11/specforge-studio",
+        "SIAGA TETANGGA dirancang sebagai pusat tanggap darurat dan layanan warga tingkat RW dengan keterbacaan luar ruang kontras WCAG AA/AAA. Dilengkapi tombol SOS tahan 2 detik + alternatif konfirmasi keyboard 1-ketuk, peta posko Leaflet interaktif dengan kalkulasi jarak terdekat Haversine, monitor tinggi muka air (TMA), lapor Saya Aman (check-in keluarga), transparansi bansos dengan penyamaran nama/NIK dan ekspor CSV nyata, pelacak tiket surat warga, kalkulator Tas Siaga 72 jam + Kartu Saku cetak, jadwal piket relawan, mode Teks Besar lansia, serta mode gelap hemat daya.",
+      tags: ["Next.js 16", "React Leaflet", "Recharts", "Civic Tech & A11y"],
+      image: "assets/images/projects/siaga-tetangga.jpg?v=1",
+      imageAlt:
+        "Tampilan beranda platform koordinasi darurat warga SIAGA TETANGGA RW 05 dengan pemantau TMA, kartu SOS darurat, dan kapasitas posko",
+      liveUrl: "https://siaga-tetangga.vercel.app",
+      liveLabel: "Buka SIAGA TETANGGA",
+      repoUrl: "https://github.com/Jefferly11/siaga-tetangga",
       repoLabel: "GitHub"
     },
+    {
+  "id": "beatcraft-studio",
+  "title": "BeatCraft Studio",
+  "type": "Web App",
+  "year": "2026",
+  "domain": "beatcraft-studio.vercel.app",
+  "accent": "#d9480f",
+  "summary": "Susun naskah video pendek dari satu ide, pilih hook, lalu uji durasi narasi dengan teleprompter.",
+  "details": "Generate Automatic menyusun lima adegan dengan narasi, arahan visual, teks layar, dan efek suara. Kreator bisa mengubah urutannya, mencoba tempo baca, lalu menyalin prompt produksi atau visual Midjourney per adegan. Proyek tersimpan di browser. Mode demo memakai templat, sedangkan naskah khusus bisa dibuat dengan Ollama atau LM Studio.",
+  "tags": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "IndexedDB"
+  ],
+  "image": "assets/images/projects/beatcraft.jpg",
+  "imageAlt": "Beranda BeatCraft Studio dengan kolom ide video dan maskot papan klip oranye",
+  "liveUrl": "https://beatcraft-studio.vercel.app/",
+  "liveLabel": "Buka BeatCraft Studio",
+  "repoUrl": ""
+},
+    {
+      "id": "ruang-fokus",
+      "title": "Ruang Fokus",
+      "type": "Web App",
+      "year": "2026",
+      "domain": "Ruang Fokus",
+      "accent": "#176752",
+      "summary": "Timer fokus dengan meja 3D interaktif, daftar tugas per proyek, dan statistik tujuh hari. Riwayat tersimpan di browser.",
+      "details": "Pilih tugas, tentukan target harian, lalu mulai sesi fokus. Ruang Fokus menghitung waktu yang tersisa setelah halaman dibuka kembali dan menawarkan jeda pendek atau panjang sesuai siklus. Aplikasi ini mendukung tema gelap, pengurangan gerak, penggunaan offline, ekspor CSV, serta pencadangan dan pemulihan JSON.",
+      "tags": [
+        "JavaScript",
+        "WebGL",
+        "Web Audio API",
+        "PWA"
+      ],
+      "image": "assets/images/projects/ruang-fokus.jpg",
+      "imageAlt": "Timer Ruang Fokus di samping lampu oranye, secangkir kopi dan tanaman di atas buku",
+      "liveUrl": "https://ruang-fokus-three.vercel.app",
+      "liveLabel": "Buka Ruang Fokus",
+      "repoUrl": ""
+    },
+    {
+  "id": "specforge-studio",
+  "title": "SpecForge Studio",
+  "type": "Web App",
+  "year": "2026",
+  "domain": "specforge-studio.vercel.app",
+  "accent": "#164bad",
+  "summary": "Web Blueprint, Design System & Flowchart Architect yang mengubah 1 kalimat ide menjadi paket PRD.md, Live Design Playground teraudit WCAG 2.1, kanvas React Flow tersinkron Mermaid, 100 referensi website visual, dan export ZIP 9 berkas.",
+  "details": "SpecForge Studio menjalankan 4-Agent Anti-Generic Blueprint Pipeline (Demo Mode, Local AI Ollama/LM Studio, dan BYOK Gemini/OpenAI) dengan gaya Architectural Blueprint Editorial. Dilengkapi GSAP 3D Paper-Unfold Specimen Dossier, HTML5 Canvas Screenshot Color Extractor, Live Design System Playground dengan kalkulator kontras WCAG 2.1 AA + tombol Auto-Fix, kanvas flowchart interaktif React Flow + Dagre yang tersinkron dua arah ke Mermaid, AI Improviser dengan Before/After Diff, riwayat versi lokal IndexedDB, serta indeks 100 referensi website nyata lintas 10 kategori lengkap dengan visualisasi mini-website interaktif dan toggle Desktop/Mobile.",
+  "tags": [
+    "Next.js 15",
+    "GSAP & Framer Motion",
+    "React Flow",
+    "Design System & WCAG"
+  ],
+  "image": "assets/images/projects/specforge-studio.jpg?v=1",
+  "imageAlt": "Thumbnail antarmuka SpecForge Studio bergaya Architectural Blueprint Editorial dengan 3D paper-unfold dossier dan Idea Composer",
+  "liveUrl": "https://specforge-studio.vercel.app",
+  "liveLabel": "Buka SpecForge Studio",
+  "repoUrl": "https://github.com/Jefferly11/specforge-studio"
+},
     {
       id: "meja-nusantara",
       title: "Meja Nusantara",
